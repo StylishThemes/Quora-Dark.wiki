@@ -1,5 +1,9 @@
 ## Changelog
 
+#### Version 1.0.5 (12/22/2014)
+
+* Fix notification popup & answer box styling
+
 #### Version 1.0.4 (11/12/2014)
 
 * Update notification feed styling.
