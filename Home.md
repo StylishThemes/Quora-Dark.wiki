@@ -1,5 +1,9 @@
 ## Changelog
 
+#### Version 1.0.6 (8/11/2015)
+
+* Fix numerous white backgrounds.
+
 #### Version 1.0.5 (12/22/2014)
 
 * Fix notification popup & answer box styling
