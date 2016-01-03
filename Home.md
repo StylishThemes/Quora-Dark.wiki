@@ -1,5 +1,9 @@
 ## Changelog
 
+#### Version 1.1.2 (1/2/2016)
+
+* Fix re-ask popup. See [issue #1](https://github.com/StylishThemes/Quora-Dark/issues/1).
+
 #### Version 1.1.1 (1/2/2016)
 
 * More style tweaks.
