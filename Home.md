@@ -1,5 +1,9 @@
 ## Changelog
 
+#### Version 1.1.1 (1/2/2016)
+
+* More style tweaks.
+
 #### Version 1.1.0 (1/2/2016)
 
 * Lots of style updates. Fixes [issue #1](https://github.com/StylishThemes/Quora-Dark/issues/1).
