@@ -1,5 +1,10 @@
 ## Changelog
 
+#### Version 1.1.4 (1/29/2016)
+
+* Add styles to profile page.
+* Style "Top Answers" sections. Fixes [issue #3](https://github.com/StylishThemes/Quora-Dark/issues/3).
+
 #### Version 1.1.3 (1/28/2016)
 
 * Add missing styles. Fixes [issue #2](https://github.com/StylishThemes/Quora-Dark/issues/2).
