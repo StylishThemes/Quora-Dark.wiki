@@ -1,5 +1,9 @@
 ## Changelog
 
+#### Version 1.1.5 (1/31/2016)
+
+*  Add style to user profiles & other fixes
+
 #### Version 1.1.4 (1/29/2016)
 
 * Add styles to profile page.
