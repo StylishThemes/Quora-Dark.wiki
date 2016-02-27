@@ -1,5 +1,10 @@
 ## Changelog
 
+#### Version 1.1.6 (2/27/2016)
+
+* Add missing class & other tweaks. See [issue #4](https://github.com/StylishThemes/Quora-Dark/issues/4).
+* Add style to Request Answers Drawer & toggle.
+
 #### Version 1.1.5 (1/31/2016)
 
 *  Add style to user profiles & other fixes
