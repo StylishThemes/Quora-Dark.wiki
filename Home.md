@@ -1,5 +1,10 @@
 ## Changelog
 
+#### Version 1.1.7 (5/5/2016)
+
+* Style clear notifications button.
+* Various UI style fixes.
+
 #### Version 1.1.6 (2/27/2016)
 
 * Add missing class & other tweaks. See [issue #4](https://github.com/StylishThemes/Quora-Dark/issues/4).
