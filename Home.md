@@ -1,5 +1,9 @@
 ## Changelog
 
+#### Version 1.1.8 (6/26/2016)
+
+* Fix white modals on answers. See [pull #5](https://github.com/StylishThemes/Quora-Dark/pull/5); thanks [@hashhar](https://github.com/hashhar)!
+
 #### Version 1.1.7 (5/5/2016)
 
 * Style clear notifications button.
