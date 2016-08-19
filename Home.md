@@ -1,61 +1,65 @@
 ## Changelog
 
-#### Version 1.1.10 (8/18/2016)
+### Version 1.1.11 (8/19/2016)
+
+* Darken search suggestion dropdown. Fixes [issue #8](https://github.com/StylishThemes/Quora-Dark/issues/8).
+
+### Version 1.1.10 (8/18/2016)
 
 * Make hover highlight transparent. Fixes [issue #7](https://github.com/StylishThemes/Quora-Dark/issues/7).
 
-#### Version 1.1.9 (6/27/2016)
+### Version 1.1.9 (6/27/2016)
 
 * Fix bright menus/overlays. See [pull #6](https://github.com/StylishThemes/Quora-Dark/pull/6); thanks [@hashhar](https://github.com/hashhar)!
 
-#### Version 1.1.8 (6/26/2016)
+### Version 1.1.8 (6/26/2016)
 
 * Fix white modals on answers. See [pull #5](https://github.com/StylishThemes/Quora-Dark/pull/5); thanks [@hashhar](https://github.com/hashhar)!
 
-#### Version 1.1.7 (5/5/2016)
+### Version 1.1.7 (5/5/2016)
 
 * Style clear notifications button.
 * Various UI style fixes.
 
-#### Version 1.1.6 (2/27/2016)
+### Version 1.1.6 (2/27/2016)
 
 * Add missing class & other tweaks. See [issue #4](https://github.com/StylishThemes/Quora-Dark/issues/4).
 * Add style to Request Answers Drawer & toggle.
 
-#### Version 1.1.5 (1/31/2016)
+### Version 1.1.5 (1/31/2016)
 
 *  Add style to user profiles & other fixes
 
-#### Version 1.1.4 (1/29/2016)
+### Version 1.1.4 (1/29/2016)
 
 * Add styles to profile page.
 * Style "Top Answers" sections. Fixes [issue #3](https://github.com/StylishThemes/Quora-Dark/issues/3).
 
-#### Version 1.1.3 (1/28/2016)
+### Version 1.1.3 (1/28/2016)
 
 * Add missing styles. Fixes [issue #2](https://github.com/StylishThemes/Quora-Dark/issues/2).
 
-#### Version 1.1.2 (1/2/2016)
+### Version 1.1.2 (1/2/2016)
 
 * Fix re-ask popup. See [issue #1](https://github.com/StylishThemes/Quora-Dark/issues/1).
 
-#### Version 1.1.1 (1/2/2016)
+### Version 1.1.1 (1/2/2016)
 
 * More style tweaks.
 
-#### Version 1.1.0 (1/2/2016)
+### Version 1.1.0 (1/2/2016)
 
 * Lots of style updates. Fixes [issue #1](https://github.com/StylishThemes/Quora-Dark/issues/1).
 
-#### Version 1.0.6 (8/11/2015)
+### Version 1.0.6 (8/11/2015)
 
 * Fix numerous white backgrounds.
 
-#### Version 1.0.5 (12/22/2014)
+### Version 1.0.5 (12/22/2014)
 
 * Fix notification popup & answer box styling
 
-#### Version 1.0.4 (11/12/2014)
+### Version 1.0.4 (11/12/2014)
 
 * Update notification feed styling.
 * Add blue styling to the upvote buttons; grey to upvoted buttons.
@@ -64,11 +68,11 @@
 * Add style to edited content; added & removed.
 * Add brown style to warning messages.
 
-#### Version 1.0.3 (9/14/2014)
+### Version 1.0.3 (9/14/2014)
 
 * Added Notification dark blue style
 
-#### Version 1.0.2 (9/14/2014)
+### Version 1.0.2 (9/14/2014)
 
 * Code
   * Darken background
@@ -76,7 +80,7 @@
 * Added background style to `html` to reduce unstyled background flash
 * Added style to Moved answer notification block
 
-#### Version 1.0.1 (9/12/2014)
+### Version 1.0.1 (9/12/2014)
 
 * Fixed sticky actionbar at bottom background color
 * Comments:
@@ -85,6 +89,6 @@
   * Tooltip text color corrected
 * Restored notification count styling
 
-#### Version 1.0 (8/26/2014)
+### Version 1.0 (8/26/2014)
 
 * Created style
