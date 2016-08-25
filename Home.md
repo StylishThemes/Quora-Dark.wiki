@@ -1,5 +1,9 @@
 ## Changelog
 
+### Version 1.1.12.(8/25/2016)
+
+* Make "Related Questions" background transparent.
+
 ### Version 1.1.11 (8/19/2016)
 
 * Darken search suggestion dropdown. Fixes [issue #8](https://github.com/StylishThemes/Quora-Dark/issues/8).
