@@ -1,5 +1,9 @@
 ## Changelog
 
+### Version 1.1.13 (12/1/2016)
+
+* Various fixes. See https://forum.userstyles.org/discussion/51751/x.
+
 ### Version 1.1.12.(8/25/2016)
 
 * Make "Related Questions" background transparent.
