@@ -1,5 +1,10 @@
 ## Changelog
 
+### Version 1.1.14 (1/24/2017)
+
+* Remove modal background. Fixes [issue #9](https://github.com/StylishThemes/Quora-Dark/issues/9).
+* Clean up selectors.
+
 ### Version 1.1.13 (12/1/2016)
 
 * Various fixes. See https://forum.userstyles.org/discussion/51751/x.
