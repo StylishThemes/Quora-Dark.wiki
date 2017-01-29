@@ -1,5 +1,14 @@
 ## Changelog
 
+### Version 1.2.0 (1/29/2017)
+
+* Fix pinned topic header. See [pull #10](https://github.com/StylishThemes/Quora-Dark/pull/10); thanks [@Xanaxiel](https://github.com/Xanaxiel)!
+* Meta:
+  * Rename bg-options2 to bg-attachment placeholder.
+  * Add authors file.
+  * Add license file.
+  * Add a build process; see the updated [contributing file](https://github.com/StylishThemes/Quora-Dark/blob/master/CONTRIBUTING.md).
+
 ### Version 1.1.14 (1/24/2017)
 
 * Remove modal background. Fixes [issue #9](https://github.com/StylishThemes/Quora-Dark/issues/9).
