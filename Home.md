@@ -1,5 +1,10 @@
 ## Changelog
 
+### Version 1.2.2 (3/23/2017)
+
+* Readme: Add Stylus link.
+* Remove background on related questions. Fixes [issue #12](https://github.com/StylishThemes/Quora-Dark/issues/12).
+
 ### Version 1.2.1 (2/4/2017)
 
 * Readme:
