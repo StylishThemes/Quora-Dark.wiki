@@ -1,5 +1,14 @@
 ## Changelog
 
+### Version 1.2.5 (11/19/2017)
+
+* Darken overlay. Fixes [issue #18](https://github.com/StylishThemes/Quora-Dark/issues/18).
+* Update Stats page styling. Fixes [issue #21](https://github.com/StylishThemes/Quora-Dark/issues/21).
+* Fix background of "What is your question?" box. See [PR #23](https://github.com/StylishThemes/Quora-Dark/pull/23); thanks [@vallovic](https://github.com/vallovic)!
+* Add style for matched_term. See [PR #24](https://github.com/StylishThemes/Quora-Dark/pull/24); thanks [@caisah](https://github.com/caisah)!
+* Profile: Remove background color of pager. Fixes [issue #22](https://github.com/StylishThemes/Quora-Dark/issues/22).
+* Session: Fix background styles.
+
 ### Version 1.2.4 (7/18/2017)
 
 * Readme:
