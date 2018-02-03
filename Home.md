@@ -1,5 +1,12 @@
 ## Changelog
 
+### Version 1.2.6 (2018-02-02)
+
+* Add survey styling.
+* Meta:
+  * Update dependencies (x2).
+  * Update authors.
+
 ### Version 1.2.5 (11/19/2017)
 
 * Darken overlay. Fixes [issue #18](https://github.com/StylishThemes/Quora-Dark/issues/18).
